@@ -7,9 +7,9 @@ export interface FlowPricingTier {
 }
 
 export const FLOW_PRICING_TIERS: FlowPricingTier[] = [
-  { name: 'Foundation', range: '$1,999' },
-  { name: 'Growth', range: '$2,999' },
-  { name: 'Bespoke', range: '$6,999' },
+  { name: 'Foundation', range: '$1,399' },
+  { name: 'Growth', range: '$2,099' },
+  { name: 'Bespoke', range: '$4,899' },
 ]
 
 // Single +GST note rendered once next to the tiers.
