@@ -4,6 +4,7 @@ import Navbar from '@/components/Navbar'
 import PromoCountdownBar from '@/components/PromoCountdownBar'
 import GoogleReviewsBanner from '@/components/GoogleReviewsBanner'
 import BottomNav from '@/components/BottomNav'
+import RebrandPopup from '@/components/RebrandPopup'
 
 /**
  * Renders the global site chrome (promo strip, top navbar, reviews banner,
@@ -16,6 +17,7 @@ export default function SiteChrome() {
       <Navbar />
       <GoogleReviewsBanner />
       <BottomNav />
+      <RebrandPopup />
     </>
   )
 }
